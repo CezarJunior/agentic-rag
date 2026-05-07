@@ -1,0 +1,11 @@
+pipeline_name,run_date,records_processed,duration_seconds,status,error_count
+ingest_orders,2024-01-15,145230,42,success,0
+transform_customers,2024-01-15,89400,31,success,0
+load_warehouse,2024-01-15,234510,87,success,0
+ingest_orders,2024-01-16,152890,45,success,0
+transform_customers,2024-01-16,91200,33,success,2
+load_warehouse,2024-01-16,244090,92,success,0
+ingest_orders,2024-01-17,138760,41,failed,15
+transform_customers,2024-01-17,0,5,failed,1
+load_warehouse,2024-01-17,0,3,skipped,0
+ingest_orders,2024-01-18,161340,48,success,0

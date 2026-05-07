@@ -1,0 +1,36 @@
+System Architecture Concepts — Overview
+
+Microservices architecture decomposes a monolithic application into small, independently
+deployable services. Each service owns its data store and communicates via well-defined APIs.
+This allows teams to develop, deploy, and scale services independently.
+
+The API Gateway pattern places a single entry point in front of all microservices. It handles
+request routing, authentication, rate limiting, and response aggregation, simplifying client
+interactions.
+
+Event-driven architecture uses events as the primary means of communication between
+components. A producer emits an event when something happens (e.g., order placed), and
+consumers react asynchronously, enabling loose coupling.
+
+The CQRS pattern (Command Query Responsibility Segregation) separates read and write models.
+Commands mutate state; queries read from optimized read replicas. This enables independent
+scaling of reads and writes.
+
+Service Mesh tools like Istio or Linkerd handle cross-cutting concerns — service discovery,
+load balancing, circuit breaking, and mutual TLS — at the infrastructure layer, not in code.
+
+Containerization with Docker packages applications and their dependencies into portable images.
+Kubernetes orchestrates containers at scale, managing deployment, autoscaling, and self-healing.
+
+The twelve-factor app methodology guides building cloud-native applications: store config in
+environment variables, treat logs as event streams, use stateless processes, and attach backing
+services as resources.
+
+Event sourcing stores state changes as an immutable sequence of events. The current state is
+derived by replaying events, enabling full audit trails and time-travel debugging.
+
+Circuit Breaker pattern prevents cascading failures: when a downstream service is unavailable,
+the circuit opens and calls fail fast instead of blocking, allowing the system to recover.
+
+Infrastructure as Code (IaC) tools like Terraform and Pulumi manage cloud resources
+declaratively, ensuring reproducible, version-controlled infrastructure deployments.

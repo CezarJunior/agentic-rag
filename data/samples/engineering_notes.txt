@@ -1,0 +1,33 @@
+Data Engineering Concepts — Engineering Notes
+
+Data pipelines are the backbone of modern data infrastructure. A pipeline moves data from
+source systems through transformation steps to a destination, such as a data warehouse or
+data lake.
+
+ETL stands for Extract, Transform, Load. It is a classic pattern where raw data is first
+extracted from operational databases, APIs, or flat files. Next, the data is cleaned,
+standardized, and enriched in the transformation stage. Finally, it is loaded into a target
+system for analytics.
+
+ELT (Extract, Load, Transform) reverses the last two steps. Data is loaded raw into a
+cloud data warehouse like BigQuery or Snowflake, where transformations run using SQL at scale.
+
+Apache Kafka is a distributed event streaming platform used for building real-time data
+pipelines. Kafka uses a publish-subscribe model where producers write records to topics and
+consumers read from those topics in parallel.
+
+Batch processing processes data in scheduled intervals — hourly, daily, or weekly. Tools like
+Apache Spark and Apache Hadoop excel at large-scale batch workloads.
+
+Stream processing handles data in near real-time as events arrive. Apache Flink and Kafka
+Streams are popular choices for stateful stream processing applications.
+
+Data quality is critical: pipelines should include validation checks, null handling, and
+schema enforcement to prevent garbage-in-garbage-out scenarios.
+
+Orchestration tools like Apache Airflow and Prefect schedule and monitor pipeline DAGs
+(Directed Acyclic Graphs), ensuring tasks run in the correct order with retries on failure.
+
+Observability in data engineering means tracking lineage, monitoring row counts, and
+alerting on data freshness SLAs. Modern stacks use dbt for transformations and Great
+Expectations for automated data quality tests.
